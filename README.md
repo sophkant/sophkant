@@ -15,10 +15,10 @@ I'm a Dynamics 365 Developer at Avanade with a background in Biomedical Engineer
 Dynamics 365 • Power Platform • C# • SQL • Azure • Python • Git
 
 ## Currently Learning
-* AI-powered business applications
-* Azure architecture and cloud-native solutions
+* AI-powered CRM solutions
+* Agentic systems
 * Health Data Science
-* Machine Learning for healthcare and real-world applications
+* Azure cloud architecture
 
 ## Connect With Me
 LinkedIn: www.linkedin.com/in/sofiacantalupo
