@@ -1,39 +1,32 @@
-## Hi, I'm Sofia 👋
+# 🏄‍♀️ Riding waves and data.
 
-🏄‍♀️ Riding waves and data.
+I'm a Senior Consultant in Technology Strategy & Architecture at Protiviti, with a background in Biomedical Engineering and a Master's degree in Biomedical Data Science.
 
-I'm a Dynamics 365 Developer at Avanade with a background in Biomedical Engineering and currently pursuing a Master's degree in Health Data Science.
+I enjoy designing software solutions, connecting systems, and exploring how AI can solve real-world problems.
 
 ## About Me
-* 💼 Building CRM and business application solutions
-* 🤖 Exploring Artificial Intelligence and Agentic Systems
-* ☁️ Interested in Azure Cloud technologies
-* 🧬 Passionate about Health Data Science
-* 🌊 Surfer and traveler
+
+- 💼 Designing business applications and scalable software solutions
+- 🏗️ Interested in software architecture, integrations, and cloud technologies
+- 🤖 Exploring AI, intelligent automation, and agentic systems
+- 🧬 Biomedical Data Science background with a strong interest in healthcare innovation
+- 🌊 Surfing, traveling, and discovering new places
 
 ## Tech Stack
-Dynamics 365 • Power Platform • C# • SQL • Azure • Python • Git
 
-## Currently Learning
-* AI-powered CRM solutions
-* Agentic systems
-* Health Data Science
-* Azure cloud architecture
+**Languages:** C# • Python • TypeScript • JavaScript • SQL
 
-## Connect With Me
-LinkedIn: www.linkedin.com/in/sofiacantalupo
+**Platforms & Cloud:** Azure • Power Platform • Dynamics 365
 
-<!--
-**sophkant/sophkant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Development:** REST APIs • .NET • Git • Azure DevOps
 
-Here are some ideas to get you started:
+## Currently Exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software & Solution Architecture
+- AI Agents and intelligent workflows
+- Cloud-native applications
+- AI-powered products and healthcare innovation
+
+## Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/sofiacantalupo)
